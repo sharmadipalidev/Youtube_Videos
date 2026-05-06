@@ -160,27 +160,4 @@ npm run preview
 - `npm run preview` previews the production build locally
 - `npm run lint` runs ESLint
 
-## Current Behavior Notes
 
-- the first page disables the `Previous` button
-- the `Next` button always increments the page
-- the app currently logs the API response to the browser console
-- the project does not currently use a separate `index.css` file
-
-## Possible Improvements
-
-- add a loading state while data is being fetched
-- improve empty-state handling if the API returns no videos
-- add reusable components such as `VideoCard` and `Pagination`
-- support search input instead of a fixed `javascript` query
-- add routing or filters
-- add tests for fetch and render behavior
-
-## Author Notes
-
-This project is a clean example of:
-
-- React state management with hooks
-- fetching external API data
-- rendering lists from nested JSON data
-- building a responsive UI with plain CSS
